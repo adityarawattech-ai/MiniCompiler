@@ -1,0 +1,79 @@
+.ast-view {
+  width: 100%;
+  height: calc(100vh - 260px);
+  min-height: 450px;
+  max-height: 84vh;
+  overflow: auto;
+  display: block;
+  border: 1px solid #d8dee2;
+  border-radius: 10px;
+  padding: 10px;
+  background: #fbfcfd;
+  box-shadow: 0 1px 4px rgba(16, 42, 72, 0.08);
+}
+
+.ast-tree-wrapper {
+  min-width: 900px;
+  min-height: 600px;
+  width: max-content;
+  height: max-content;
+  display: inline-block;
+  position: relative;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.ast-empty {
+  color: #52606d;
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.rd3t-tree-container {
+  cursor: grab;
+  transition: transform 0.25s ease;
+  min-width: 900px;
+  min-height: 600px;
+}
+
+.rd3t-tree-container:active {
+  cursor: grabbing;
+}
+
+/* Prevent layout shift during wheel zoom */
+.rd3t-svg {
+  overflow: visible !important;
+  display: block;
+  min-width: 900px;
+  min-height: 600px;
+}
+
+
+.ast-empty {
+  color: #52606d;
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.rd3t-tree-container {
+  cursor: grab;
+  transition: transform 0.25s ease;
+}
+
+.rd3t-tree-container:active {
+  cursor: grabbing;
+}
+
+/* Prevent layout shift during wheel zoom */
+.rd3t-svg {
+  overflow: visible !important;
+  display: block;
+  min-width: 640px;
+  min-height: 480px;
+}

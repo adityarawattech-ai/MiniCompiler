@@ -1,0 +1,39 @@
+.panel {
+  border: 1px solid rgba(83, 192, 255, 0.35);
+  background: linear-gradient(145deg, #11253d, #122a44);
+  border-radius: 14px;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+  padding: 16px;
+  min-height: 330px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.17s ease, box-shadow 0.17s ease;
+}
+
+.panel:hover {
+  box-shadow: 0 20px 36px rgba(0, 0, 0, 0.28);
+  transform: translateY(-2px);
+}
+
+.panel-title {
+  color: var(--accent);
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.panel-content {
+  flex: 1;
+  overflow: hidden;
+}
+
+.panel-explanation {
+  margin-top: auto;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  border-top: 1px solid rgba(162, 188, 214, 0.25);
+  padding-top: 10px;
+  word-break: break-word;
+}

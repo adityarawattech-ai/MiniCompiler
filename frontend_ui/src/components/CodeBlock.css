@@ -1,0 +1,37 @@
+.code-block {
+  position: relative;
+  background-color: #000;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #00ff41;
+  color: #000;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 0.8em;
+}
+
+.code-content {
+  margin: 0;
+  font-family: monospace;
+  color: #00ff41;
+  overflow-x: auto;
+}
+
+.code-line {
+  display: flex;
+}
+
+.line-number {
+  color: #666;
+  margin-right: 10px;
+  min-width: 30px;
+  text-align: right;
+}
